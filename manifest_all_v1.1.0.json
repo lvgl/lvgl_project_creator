@@ -3679,7 +3679,7 @@
             }
         ],
         "lvglVersion": "8.3.11",
-        "lastUpdated": "2026-11-13T07:47:24Z"
+        "lastUpdated": "2026-11-26T09:01:50Z"
     },
     {
         "name": "GigaDevice GD32F470I-EVAL",
@@ -3743,8 +3743,8 @@
                 ]
             }
         ],
-        "lvglVersion": "9.6.0",
-        "lastUpdated": "2026-11-13T07:45:55Z"
+        "lvglVersion": "8.3.11",
+        "lastUpdated": "2026-11-26T09:36:34Z"
     },
     {
         "name": "GigaDevice GD32F503V-EVAL",
@@ -3808,8 +3808,8 @@
                 ]
             }
         ],
-        "lvglVersion": "9.6.0",
-        "lastUpdated": "2026-10-28T06:52:50Z"
+        "lvglVersion": "8.3.11",
+        "lastUpdated": "2026-10-28T06:14:04Z"
     },
     {
         "name": "GigaDevice GD32F527I-EVAL",
@@ -3938,8 +3938,8 @@
                 ]
             }
         ],
-        "lvglVersion": "9.6.0",
-        "lastUpdated": "2026-11-06T09:37:06Z"
+        "lvglVersion": "8.3.11",
+        "lastUpdated": "2026-11-26T09:35:31Z"
     },
     {
         "name": "GigaDevice GD32H759I-EVAL",
@@ -4003,8 +4003,8 @@
                 ]
             }
         ],
-        "lvglVersion": "9.6.0",
-        "lastUpdated": "2026-11-10T07:38:34Z"
+        "lvglVersion": "8.3.11",
+        "lastUpdated": "2026-11-09T08:48:25Z"
     },
     {
         "name": "GigaDevice GD32VW553H-EVAL",
@@ -4067,8 +4067,8 @@
                 ]
             }
         ],
-        "lvglVersion": "9.6.0",
-        "lastUpdated": "2026-11-13T07:46:47Z"
+        "lvglVersion": "8.3.11",
+        "lastUpdated": "2026-11-13T01:44:25Z"
     },
     {
         "name": "GigaDevice GD32W515P-EVAL",
