@@ -3347,7 +3347,8 @@
             "v9.2"
         ],
         "getStartedInstructions": "Follow the instructions in README.md to set up the device, install the 86Duino IDE and libraries, and upload the program.",
-        "settings": []
+        "settings": [],
+        "lastUpdated": "2025-08-15T19:27:01Z"
     },
     {
         "name": "STM32U5G9J-DK2",
