@@ -120,7 +120,7 @@
             }
         ],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "Eclipse Simulator with SDL",
@@ -198,7 +198,7 @@
             }
         ],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:17Z"
+        "lastUpdated": "2026-12-01T10:59:27Z"
     },
     {
         "name": "Simulator project for LVGL embedded GUI Library",
@@ -272,7 +272,7 @@
             }
         ],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:26Z"
+        "lastUpdated": "2026-12-01T10:59:31Z"
     },
     {
         "name": "Renesas RA8D1-EK",
@@ -747,7 +747,7 @@
                 ]
             }
         ],
-        "lastUpdated": "2026-11-25T17:45:46Z"
+        "lastUpdated": "2026-12-01T09:07:52Z"
     },
     {
         "name": "ESP32-S3-Korvo-2",
@@ -830,7 +830,7 @@
                 ]
             }
         ],
-        "lastUpdated": "2026-11-25T17:45:46Z"
+        "lastUpdated": "2026-12-01T09:07:52Z"
     },
     {
         "name": "ESP32-S3-LCD-EV-Board",
@@ -935,7 +935,7 @@
                 ]
             }
         ],
-        "lastUpdated": "2026-11-25T17:45:46Z"
+        "lastUpdated": "2026-12-01T09:07:52Z"
     },
     {
         "name": "ESP32-S3-BOX-3",
@@ -1018,7 +1018,7 @@
                 ]
             }
         ],
-        "lastUpdated": "2026-11-25T17:45:46Z"
+        "lastUpdated": "2026-12-01T09:07:52Z"
     },
     {
         "name": "ESP32-BOX",
@@ -1101,7 +1101,7 @@
                 ]
             }
         ],
-        "lastUpdated": "2026-11-25T17:45:46Z"
+        "lastUpdated": "2026-12-01T09:07:52Z"
     },
     {
         "name": "ESP32-BOX-Lite",
@@ -1184,7 +1184,7 @@
                 ]
             }
         ],
-        "lastUpdated": "2026-11-25T17:45:46Z"
+        "lastUpdated": "2026-12-01T09:07:52Z"
     },
     {
         "name": "M5SDial",
@@ -1267,7 +1267,7 @@
                 ]
             }
         ],
-        "lastUpdated": "2026-11-25T17:45:46Z"
+        "lastUpdated": "2026-12-01T09:07:52Z"
     },
     {
         "name": "M5Stack CoreS3",
@@ -1350,7 +1350,7 @@
                 ]
             }
         ],
-        "lastUpdated": "2026-11-25T17:45:46Z"
+        "lastUpdated": "2026-12-01T09:07:52Z"
     },
     {
         "name": "NuttX Simulator",
@@ -2294,7 +2294,7 @@
                 ]
             }
         ],
-        "lastUpdated": "2026-11-01T00:18:10Z"
+        "lastUpdated": "2026-12-01T00:20:02Z"
     },
     {
         "name": "Alif E7 AI/ML AppKit",
@@ -2442,7 +2442,7 @@
         "getStartedInstructions": "Follow the guide in the [README](https://github.com/lvgl/lv_port_linux/tree/master/boards/f-and-s_picocoremx93/README.md)",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "GLYN UI2 Starter Kit",
@@ -2480,7 +2480,7 @@
         "getStartedInstructions": "1. Open the project folder and update the submodules: `git submodule update --init --recursive` \n2. Follow the guide in the [README](https://raw.githubusercontent.com/lvgl/lv_port_linux/master/boards/glyn_ui2-starter-kit/README.md)",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "i.MX 93 Evaluation Kit",
@@ -2518,7 +2518,7 @@
         "getStartedInstructions": "1. Open the project folder and update the submodules: `git submodule update --init --recursive` \n2. Follow the guide in the [README](https://github.com/lvgl/lv_port_linux/tree/master/boards/nxp_imx93/README.md)",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "Renesas RZ/G3E-EVKIT",
@@ -2557,7 +2557,7 @@
         "getStartedInstructions": "1. Open the project folder and update the submodules: `git submodule update --init --recursive` \n2. Follow the guide in the [README](https://github.com/lvgl/lv_port_linux/tree/master/boards/renesas_rz-g3e-evkit/README.md)",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "Renesas RZ/G3L-EVKIT",
@@ -2595,7 +2595,7 @@
         "getStartedInstructions": "1. Open the project folder and update the submodules: `git submodule update --init --recursive` \n2. Follow the guide in the [README](https://github.com/lvgl/lv_port_linux/tree/master/boards/renesas_rz-g3l-evkit/README.md)",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "STM32MP157F-DK2",
@@ -2632,7 +2632,7 @@
         "getStartedInstructions": "1. Open the project folder and update the submodules: `git submodule update --init --recursive` \n2. Follow the guide in the [README](https://raw.githubusercontent.com/lvgl/lv_port_linux/master/boards/stm32mp157f-dk/README.md)",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "STM32MP257F-DK",
@@ -2671,7 +2671,7 @@
         "getStartedInstructions": "1. Open the project folder and update the submodules: `git submodule update --init --recursive` \n2. Follow the guide in the [README](https://github.com/lvgl/lv_port_linux/tree/master/boards/stm32mp257f-dk/README.md)",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "Texas Instruments SK-AM62B-P1",
@@ -2710,7 +2710,7 @@
         "getStartedInstructions": "1. Open the project folder and update the submodules: `git submodule update --init --recursive` \n2. Follow the guide in the [README](https://github.com/lvgl/lv_port_linux/tree/master/boards/texas-instruments_sk-am62b-p1/README.md#getting-started)",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "Texas Instruments TMDS62LEVM",
@@ -2748,7 +2748,7 @@
         "getStartedInstructions": "1. Open the project folder and update the submodules: `git submodule update --init --recursive` \n2. Follow the guide in the [README](https://github.com/lvgl/lv_port_linux/tree/master/boards/texas-instruments_sk-am62l/README.md#getting-started)",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "Texas Instruments SK-AM62P-LP",
@@ -2787,7 +2787,7 @@
         "getStartedInstructions": "1. Open the project folder and update the submodules: `git submodule update --init --recursive` \n2. Follow the guide in the [README](https://github.com/lvgl/lv_port_linux/blob/master/boards/texas-instruments_sk-am62p-lp/README.md#getting-started)",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "Toradex Verdin AM62",
@@ -2827,7 +2827,7 @@
         "getStartedInstructions": "1. Open the project folder and update the submodules: `git submodule update --init --recursive` \n2. Follow the guide in the [README](https://github.com/lvgl/lv_port_linux/blob/master/boards/toradex-verdin_am62/README.md#getting-started)",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "Toradex Verdin imx8mm",
@@ -2867,7 +2867,7 @@
         "getStartedInstructions": "1. Open the project folder and update the submodules: `git submodule update --init --recursive` \n2. Follow the guide in the [README](https://github.com/lvgl/lv_port_linux/blob/master/boards/toradex-verdin_imx8m-mini/README.md#getting-started)",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:16:09Z"
+        "lastUpdated": "2026-12-01T10:59:22Z"
     },
     {
         "name": "MIMXRT1170-EVKB",
@@ -2910,7 +2910,7 @@
         "getStartedInstructions": "Follow the instructions in README.md under \"Run the project\".",
         "settings": [],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:17:26Z"
+        "lastUpdated": "2026-12-01T10:59:43Z"
     },
     {
         "name": "Riverdi STM32U5 Embedded 5\u201d",
@@ -2980,7 +2980,7 @@
             }
         ],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:17:59Z"
+        "lastUpdated": "2026-12-01T10:59:53Z"
     },
     {
         "name": "Riverdi STM32H7 Embedded 7\u201d",
@@ -3050,7 +3050,7 @@
             }
         ],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:18:10Z"
+        "lastUpdated": "2026-12-01T11:00:03Z"
     },
     {
         "name": "Riverdi STM32H7 Embedded 10.1\u201d",
@@ -3120,7 +3120,7 @@
             }
         ],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:18:05Z"
+        "lastUpdated": "2026-12-01T10:59:58Z"
     },
     {
         "name": "Viewe ESP32 S3 Smart Display",
@@ -3308,7 +3308,7 @@
             }
         ],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:17:34Z"
+        "lastUpdated": "2026-12-01T10:59:47Z"
     },
     {
         "name": "iCOP QEC-PPC-M-090T",
@@ -3417,7 +3417,7 @@
             }
         ],
         "lvglVersion": "10.0.0",
-        "lastUpdated": "2026-11-15T00:18:38Z"
+        "lastUpdated": "2026-12-01T11:00:25Z"
     },
     {
         "name": "Viewe ESP32 S3 Touch Knob Display",
@@ -3874,7 +3874,7 @@
             }
         ],
         "lvglVersion": "9.6.0",
-        "lastUpdated": "2026-11-11T03:33:32Z"
+        "lastUpdated": "2026-12-01T09:22:59Z"
     },
     {
         "name": "GigaDevice GD32F5HCR-EVAL",
@@ -4133,6 +4133,6 @@
             }
         ],
         "lvglVersion": "9.6.0",
-        "lastUpdated": "2026-11-12T08:06:29Z"
+        "lastUpdated": "2026-12-01T09:51:27Z"
     }
 ]
